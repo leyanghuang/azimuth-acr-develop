@@ -1,0 +1,6 @@
+librosa
+torchaudio
+torch
+faiss-cpu
+audiomentations
+supabase
